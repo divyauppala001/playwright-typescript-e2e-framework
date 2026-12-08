@@ -8,7 +8,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # pinned: Playwright 1.49 --with-deps does not support newer images yet
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
