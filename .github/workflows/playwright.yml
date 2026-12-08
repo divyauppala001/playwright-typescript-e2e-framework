@@ -11,8 +11,8 @@ jobs:
     runs-on: ubuntu-24.04  # pinned: Playwright 1.49 --with-deps does not support newer images yet
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -21,7 +21,7 @@ jobs:
       - run: npx playwright install --with-deps chromium firefox webkit
       - name: Run API + cross-browser UI suites
         run: npm run test:all-browsers
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: playwright-report
