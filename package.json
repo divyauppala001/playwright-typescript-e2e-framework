@@ -1,0 +1,21 @@
+{
+  "name": "playwright-typescript-e2e-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript UI and API test automation framework (portfolio project, synthetic data)",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=chromium",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:all-browsers": "ALL_BROWSERS=1 playwright test",
+    "typecheck": "tsc",
+    "report": "playwright show-report",
+    "sut": "node sut/server.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.20.7",
+    "typescript": "^5.6.3"
+  }
+}
